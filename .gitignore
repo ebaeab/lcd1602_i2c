@@ -1,0 +1,14 @@
+# Build outputs
+*.o
+lcd1602_demo
+test_i2c
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
