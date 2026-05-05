@@ -147,6 +147,10 @@ int main() {
 }
 ```
 
+## 参考资料
+
+- [LCD1602_I2C_Linux](https://github.com/MikhailBerezhanov/LCD1602_I2C_Linux)
+
 ## 许可证
 
 MIT License
